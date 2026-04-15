@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AMPLIFY</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body class="main_body">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero--left">
+        <div class="hero-video__wrapper">
+          <div class="hero-badge">
+            <span class="hero-badge__logo">AMPLIFY</span>
+          </div>
+
+          <div class="hero__heading">
+            <span class="hero__heading--1">We need to act</span>
+            <span class="hero__heading--2">while we</span>
+            <span class="hero__heading--3">Still can</span>
+          </div>
+
+          <video autoplay muted loop playsinline>
+            <source src="assets/hero_video.mp4" type="video/mp4" />
+          </video>
+
+          <input
+            type="checkbox"
+            class="hero-menu-toggle"
+            id="hero-menu-toggle"
+          />
+
+          <label for="hero-menu-toggle" class="hamburger">
+            <svg
+              width="40"
+              height="54"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M20 7H4"
+                stroke="#ffe3ff"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+              <path
+                d="M20 12H4"
+                stroke="#ffe3ff"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+              <path
+                d="M20 17H4"
+                stroke="#ffe3ff"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </label>
+
+          <div class="hero-menu">
+            <label for="hero-menu-toggle" class="hero-menu__close">✕</label>
+
+            <div class="hero-menu__content">
+              <span class="hero-menu__label">WHERE TO?</span>
+
+              <nav class="hero-menu__nav">
+                <a href="#" class="hero-menu__link active">About Us</a>
+                <a href="#" class="hero-menu__link">Our Work</a>
+                <a href="#" class="hero-menu__link">Our Research</a>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero--right">
+        <div class="card card--blue">
+          <div class="arrow">
+            <svg
+              class="take__action__cards--arrow"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M7 17L17 7M17 7H8M17 7V16"
+                stroke="#003da2"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <div class="card-text">
+            <p>AMPLIFY</p>
+            <p>Home</p>
+            <p>Truths</p>
+          </div>
+        </div>
+
+        <div class="card card--pink">
+          <div class="arrow">
+            <svg
+              class="take__action__cards--arrow"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M7 17L17 7M17 7H8M17 7V16"
+                stroke="#831672"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <div class="card-text">
+            <p>AMPLIFY’s</p>
+            <p>Work</p>
+          </div>
+        </div>
+
+        <div class="card card--green">
+          <div class="arrow">
+            <svg
+              class="take__action__cards--arrow"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M7 17L17 7M17 7H8M17 7V16"
+                stroke="#027a48"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <div class="card-text">
+            <p>AMPLIFY</p>
+            <p>Newsroom</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro">
+      <div class="intro__container">
+        <p class="intro__subtitle">
+          71% of Australians agree that the Australian promise has been broken.
+        </p>
+
+        <p class="intro__text">
+          For decades Australians have enjoyed a
+          <span class="intro__highlight">rising</span>
+          standard of living, the expectation of a
+          <span class="intro__highlight">fair go</span>
+          for all, and a belief that the next generation would enjoy
+          <span class="intro__highlight">greater opportunity</span>
+          than the last.
+          <br /><br />
+          The promise to Australians has been broken.
+          <br /><br />
+          <strong>AMPLIFY</strong> brings Australians together to confront
+          <span class="intro__highlight">hard truths</span>, shape
+          <span class="intro__highlight">bold solutions</span>, and advocate for
+          <span class="intro__highlight">change</span>
+          to rebuild the promise — while we still can.
+        </p>
+      </div>
+    </section>
+
+    <section class="action">
+      <h2 class="action__heading">Take action with AMPLIFY</h2>
+
+      <div class="action__inner">
+        <a href="#" class="action-card action-card--cyan">
+          <div class="action-card__arrow">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M7 17L17 7M17 7H8M17 7V16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <span class="action-card__meta">Sign up</span>
+
+          <div class="action-card__text">
+            <p>Join us</p>
+          </div>
+        </a>
+
+        <a href="#" class="action-card action-card--green">
+          <div class="action-card__arrow">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M7 17L17 7M17 7H8M17 7V16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <span class="action-card__meta">Donate</span>
+
+          <div class="action-card__text">
+            <p>Support us</p>
+          </div>
+        </a>
+
+        <a href="#" class="action-card action-card--pink">
+          <div class="action-card__arrow">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M7 17L17 7M17 7H8M17 7V16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <span class="action-card__meta">Connect</span>
+
+          <div class="action-card__text">
+            <p>Contact us</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="community">
+      <div class="community__container">
+        <h2 class="community__title">Meet a few of our community members</h2>
+      </div>
+
+      <div class="community__grid">
+        <!-- CARD 1 : Tonia Krebs -->
+        <article class="community-card community-theme--purple" tabindex="0">
+          <div class="community-card__inner">
+            <div class="community-card__front">
+              <img src="assets/tonia_krebs.png" alt="Tonia Krebs" />
+            </div>
+            <div class="community-card__back">
+              <span class="community-card__name">Tonia Krebs</span>
+              <span class="community-card__divider"></span>
+              <p class="community-card__quote">
+                “As a property professional and financial wellbeing advocate, I
+                want to see practical, data-driven strategies that improve
+                affordability, increase occupancy, and deliver sustainable homes
+                through collaboration between community, government and
+                industry.”
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 2 : Jim Hardy -->
+        <article class="community-card community-theme--green" tabindex="0">
+          <div class="community-card__inner">
+            <div class="community-card__front">
+              <img src="assets/jim_hardy.png" alt="Jim Hardy" />
+            </div>
+            <div class="community-card__back">
+              <span class="community-card__name">Jim Hardy</span>
+              <span class="community-card__divider"></span>
+              <p class="community-card__quote">
+                “I am a retired community banker who firsthand has seen how
+                private-sector inspired action makes a REAL difference.
+                Government alone can’t solve the myriads of structural solutions
+                required for this fundamental economic issue.”
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 3 : Affine Lai -->
+        <article class="community-card community-theme--magenta" tabindex="0">
+          <div class="community-card__inner">
+            <div class="community-card__front">
+              <img src="assets/affine_lai.png" alt="Affine Lai" />
+            </div>
+            <div class="community-card__back">
+              <span class="community-card__name">Affine Lai</span>
+              <span class="community-card__divider"></span>
+              <p class="community-card__quote">
+                “Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Laudantium enim consectetur nihil amet neque similique repellat
+                aliquam alias et aspernatur!”
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 4 : Bradley Walker -->
+        <article class="community-card community-theme--blue" tabindex="0">
+          <div class="community-card__inner">
+            <div class="community-card__front">
+              <img src="assets/bradley_walker.png" alt="Bradley Walker" />
+            </div>
+            <div class="community-card__back">
+              <span class="community-card__name">Bradley Walker</span>
+              <span class="community-card__divider"></span>
+              <p class="community-card__quote">
+                “Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Laudantium enim consectetur nihil amet neque similique repellat
+                aliquam alias et aspernatur!”
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 5 : Mukund Rajesh -->
+        <article class="community-card community-theme--magenta" tabindex="0">
+          <div class="community-card__inner">
+            <div class="community-card__front">
+              <img src="assets/mukund_rajesh.png" alt="Mukund Rajesh" />
+            </div>
+            <div class="community-card__back">
+              <span class="community-card__name">Mukund Rajesh</span>
+              <span class="community-card__divider"></span>
+              <p class="community-card__quote">
+                “Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Laudantium enim consectetur nihil amet neque similique repellat
+                aliquam alias et aspernatur!”
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 6 : Ann Uldridge -->
+        <article class="community-card community-theme--blue" tabindex="0">
+          <div class="community-card__inner">
+            <div class="community-card__front">
+              <img src="assets/ann_uldridge.png" alt="Ann Uldridge" />
+            </div>
+            <div class="community-card__back">
+              <span class="community-card__name">Ann Uldridge</span>
+              ️<span class="community-card__divider"></span>
+              <p class="community-card__quote">
+                “Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Laudantium enim consectetur nihil amet neque similique repellat
+                aliquam alias et aspernatur!”
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 7 : Callan Hutchinson -->
+        <article class="community-card community-theme--purple" tabindex="0">
+          <div class="community-card__inner">
+            <div class="community-card__front">
+              <img src="assets/callan_hutchinson.png" alt="Callan Hutchinson" />
+            </div>
+            <div class="community-card__back">
+              <span class="community-card__name">Callan Hutchinson</span>
+              ️<span class="community-card__divider"></span>
+              <p class="community-card__quote">
+                “Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Laudantium enim consectetur nihil amet neque similique repellat
+                aliquam alias et aspernatur!”
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 8 : Mace James-Veitch -->
+        <article class="community-card community-theme--green" tabindex="0">
+          <div class="community-card__inner">
+            <div class="community-card__front">
+              <img src="assets/mace_james.png" alt="Mace James-Veitch" />
+            </div>
+            <div class="community-card__back">
+              <span class="community-card__name">Mace James-Veitch</span>
+              <span class="community-card__divider"></span>
+              <p class="community-card__quote">
+                “Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Laudantium enim consectetur nihil amet neque similique repellat
+                aliquam alias et aspernatur!”
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="how-work">
+      <div class="how-work__intro">
+        <h2 class="how-work__title">How we work</h2>
+
+        <p class="how-work__description">
+          The promise to Australians has been broken. AMPLIFY's work elevates
+          the community’s voice, building political courage to act and rebuild
+          that promise — while we still can.
+        </p>
+
+        <a href="#" class="how-work__cta">
+          <span>Explore</span>
+          <svg
+            class="how-work__cta-arrow"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              d="M17 15.586 6.707 5.293 5.293 6.707 15.586 17H7v2h12V7h-2v8.586z"
+            />
+          </svg>
+        </a>
+      </div>
+
+      <div class="how-work__three-s">
+        <div class="three-s">
+          <h3 class="three-s__title">Seek <i class="fa fa-search"></i></h3>
+          <p class="three-s__text">
+            We seek out the best evidence-based reforms from leading experts
+            around the world to the issues that are most important to the
+            Australian community.
+          </p>
+        </div>
+
+        <div class="three-s">
+          <h3 class="three-s__title">
+            Solve <i class="fa fa-lightbulb-o"></i>
+          </h3>
+          <p class="three-s__text">
+            We empower the community to find solutions, using cutting edge tools
+            to debate, deliberate and build consensus.
+          </p>
+        </div>
+
+        <div class="three-s">
+          <h3 class="three-s__title">Spark <i class="fa fa-gear"></i></h3>
+          <p class="three-s__text">
+            We spark the change the community wants to see by advocating to
+            those with the power to make change happen.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="image-section">
+      <div class="image-section__wrapper">
+        <img
+          src="./assets/background.jpg"
+          alt="Australia's first National AMPLIFICATION on Housing"
+          class="image-section__img"
+        />
+
+        <div class="image-tooltip">
+          <span class="image-tooltip__text">
+            Step inside the AMPLIFICATION
+          </span>
+          <span class="image-tooltip__icon">▶</span>
+        </div>
+
+        <div class="image-section__caption">
+          Australia’s first National AMPLIFICATION on Housing, February 2025
+        </div>
+      </div>
+    </section>
+
+    <section class="our-work">
+      <h2 class="our-work__title">Our work</h2>
+
+      <div class="our-work__card">
+        <div class="our-work__image">
+          <img src="assets/our_work.webp" alt="Community discussion" />
+        </div>
+
+        <div class="our-work__content">
+          <h3 class="our-work__heading">Our insights</h3>
+
+          <p class="our-work__text">
+            We can only rebuild the promise to Australians when we listen to
+            Australians. We're listening, learning, and amplifying the
+            collective voice of Australians, ensuring that solutions reflect
+            what the country really wants and needs. AMPLIFY INSIGHTS are the
+            results of our continuous community polling.
+          </p>
+
+          <a href="#" class="our-work__link">
+            <span class="our-work__meta">Learn more</span>
+
+            <svg
+              class="our-work__arrow"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                d="M17 15.586 6.707 5.293 5.293 6.707 15.586 17H7v2h12V7h-2v8.586z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="news">
+      <h2 class="news__title">In the news</h2>
+
+      <div class="news__scroller">
+        <article class="news-card">
+          <div class="news-card__meta">
+            <span>In the news</span>
+            <span>AUGUST 27, 2024</span>
+          </div>
+          <p class="news-card__source">STARTUP DAILY</p>
+          <h3 class="news-card__headline">
+            Square Peg’s Paul Bassat launches Amplify, a citizen-based political
+            policy lobby group
+          </h3>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card__meta">
+            <span>In the news</span>
+            <span>AUGUST 27, 2024</span>
+          </div>
+          <p class="news-card__source">FINANCIAL REVIEW</p>
+          <h3 class="news-card__headline">
+            Paul Bassat’s biggest ever bet isn’t a start-up
+          </h3>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card__meta">
+            <span>In the news</span>
+            <span>AUGUST 27, 2024</span>
+          </div>
+          <p class="news-card__source">AFR</p>
+          <h3 class="news-card__headline">
+            Amplify aims to bridge divide by elevating non-partisan debate
+          </h3>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card__meta">
+            <span>In the news</span>
+            <span>SEPTEMBER 3, 2024</span>
+          </div>
+          <p class="news-card__source">THE AGE</p>
+          <h3 class="news-card__headline">
+            Why Amplify wants to reshape public debate in Australia
+          </h3>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card__meta">
+            <span>In the news</span>
+            <span>SEPTEMBER 10, 2024</span>
+          </div>
+          <p class="news-card__source">GUARDIAN</p>
+          <h3 class="news-card__headline">
+            New civic movement looks to rebuild trust in democracy
+          </h3>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card__meta">
+            <span>In the news</span>
+            <span>SEPTEMBER 18, 2024</span>
+          </div>
+          <p class="news-card__source">SBS NEWS</p>
+          <h3 class="news-card__headline">
+            Inside Amplify’s plan to give Australians a stronger voice
+          </h3>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <div class="footer__left">
+          <h3 class="footer__heading">Join the conversation</h3>
+
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook" class="footer__social">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9v-2.9h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.5v1.9h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"
+                />
+              </svg>
+            </a>
+
+            <a href="#" aria-label="LinkedIn" class="footer__social">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5ZM3 21h4V9H3v12Zm7 0h4v-6.5c0-1.7.3-3.3 2.4-3.3 2 0 2 1.9 2 3.4V21h4v-7.2c0-3.5-.7-6.2-4.8-6.2-2 0-3.3 1.1-3.8 2.1h-.1V9h-3.7v12Z"
+                />
+              </svg>
+            </a>
+
+            <a href="#" aria-label="Instagram" class="footer__social">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm5 5a5 5 0 1 0 .001 10.001A5 5 0 0 0 12 7Zm6.5-.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z"
+                />
+              </svg>
+            </a>
+
+            <a href="#" aria-label="TikTok" class="footer__social">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M21 8.1c-1.9 0-3.5-.8-4.7-2V16c0 3.3-2.7 6-6 6s-6-2.7-6-6 2.7-6 6-6c.4 0 .8 0 1.2.1v3.1a2.9 2.9 0 1 0 2 2.8V2h3.2c.3 2.2 2.1 3.9 4.3 4v2.1Z"
+                />
+              </svg>
+            </a>
+          </div>
+
+          <div class="footer__contact">
+            <p>
+              <a href="mailto:hello@amplifyaus.org">hello@amplifyaus.org</a>
+            </p>
+            <p><a href="tel:1300267287">1300 267 287</a></p>
+            <p>Amplify PO Box Q76 QVB NSW 1230</p>
+          </div>
+        </div>
+
+        <div class="footer__acknowledgement">
+          <p>
+            We acknowledge the traditional owners and custodians of country
+            throughout Australia and acknowledge their continuing connection to
+            land, waters and community. We pay our respects to the people, the
+            cultures and the elders past, present and emerging. AMPLIFY builds
+            on more than ten thousand years of collective decision-making and
+            governance by First Nations peoples.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Amplify Pty Ltd</p>
+
+        <div class="footer__links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Website by IGNITE®</a>
+        </div>
+      </div>
+        <div class="footer__banner">
+          <h2 class="footer__brand">AMPLIFY</h2>
+
+          <div class="footer__next">
+            <span class="footer__next-label">NEXT UP</span>
+            <span class="footer__next-title">Bolder Action on Housing</span>
+          </div>
+
+          <div class="footer__shapes">
+            <div class="footer__yellow-curve"></div>
+            <div class="footer__pink footer__pink--left"></div>
+            <div class="footer__pink footer__pink--right"></div>
+          </div>
+        </div>
+      </footer>
+  </body>
+</html>

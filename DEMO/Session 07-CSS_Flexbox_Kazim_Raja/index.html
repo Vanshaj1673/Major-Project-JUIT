@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyWebsite</title>
+  <style>
+    body{
+      background-color: aqua;
+    }
+  </style>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header__container">
+      <div class="header__brand">
+        <span class="header__icon">✉️</span>
+        <span class="header__logo">MyWebsite</span>
+      </div>
+
+      <nav class="header__nav">
+        <ul class="nav">
+          <li class="nav__item"><a class="nav__link" href="#">Home</a></li>
+          <li class="nav__item"><a class="nav__link" href="#">About</a></li>
+          <li class="nav__item"><a class="nav__link" href="#">Services</a></li>
+          <li class="nav__item"><a class="nav__link" href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__content">
+      <h1 class="hero__title">Build Your CSS Skills</h1>
+      <p class="hero__text">
+        Practice your CSS box model and layout skills by building this page!
+        <br />
+        Adjust padding, margins, and more.
+      </p>
+      <button class="button button--primary">Get Started</button>
+    </div>
+  </section>
+
+  <!-- Main Content with Sidebar -->
+  <div class="content-wrapper">
+    
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-sticky">
+        <h3 class="sidebar-title">Sticky Form</h3>
+        <form class="sidebar-form">
+          <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Enter username" />
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter password" />
+          </div>
+          <button type="submit" class="button button--primary">Submit</button>
+        </form>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      
+      <!-- Features -->
+      <section class="features">
+        <div class="features__container">
+
+          <div class="feature-card">
+            <div class="feature-card__icon feature-card__icon--green">✈️</div>
+            <h3 class="feature-card__title">Feature One</h3>
+            <p class="feature-card__text">
+              Description of the second feature goes here.
+            </p>
+            <button class="button button--green">Learn More</button>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-card__icon feature-card__icon--orange">💬</div>
+            <h3 class="feature-card__title">Feature Two</h3>
+            <p class="feature-card__text">
+              Description of the third feature goes here.
+            </p>
+            <button class="button button--orange">Learn More</button>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section class="pricing">
+        <div class="pricing__container">
+
+          <div class="pricing-card">
+            <div class="pricing-card__header pricing-card__header--green">
+              Standard Plan
+            </div>
+            <div class="pricing-card__body">
+              <p class="pricing-card__price">$49 <span>/ month</span></p>
+              <ul class="pricing-card__list">
+                <li>50 Projects</li>
+                <li>50GB Storage</li>
+                <li>Priority Support</li>
+              </ul>
+              <button class="button button--green">Select</button>
+            </div>
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-card__header pricing-card__header--orange">
+              Premium Plan
+            </div>
+            <div class="pricing-card__body">
+              <p class="pricing-card__price">$99 <span>/ month</span></p>
+              <ul class="pricing-card__list">
+                <li>Unlimited Projects</li>
+                <li>200GB Storage</li>
+                <li>24/7 Support</li>
+              </ul>
+              <button class="button button--orange">Select</button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      
+
+  <!-- Footer -->
+  <footer class="footer">
+  <div class="footer__container">
+
+    <!-- About -->
+    <div class="footer__column">
+      <h4 class="footer__title">About</h4>
+      
+
+      <ul class="footer__list">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Team</a></li>
+      </ul>
+    </div>
+
+    <!-- Links -->
+    <div class="footer__column">
+      <h4 class="footer__title">Links</h4>
+      
+
+      <ul class="footer__list footer__list--check">
+        <li>FAQ</li>
+        <li>Blog</li>
+        <li>Support</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer__column">
+      <h4 class="footer__title">Contact</h4>
+      
+
+      <div class="footer__contact--one">
+        <span>✉️ Email: info@example.com</span>
+        
+      </div>
+      <br/>
+      <div class="footer__contact--two">
+        <span>📞 Phone: (123) 456-7890</span>
+      </div>
+    </div>
+
+  </div>
+</footer>
+</body>
+</html>

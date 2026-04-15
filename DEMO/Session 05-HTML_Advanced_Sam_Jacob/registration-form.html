@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <style>
+        body{
+            background-color: aqua;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+    <h1>Job Application Form</h1>
+    <p>Please fill out the form below to apply for a job position.</p>
+</header>
+
+<main>
+
+    <!-- Application Instructions -->
+    <section>
+        <details>
+            <summary>Application Instructions</summary>
+            <p>
+                Please ensure that all details entered are correct before submission.
+                Shortlisted candidates will be contacted via email within 7 working days.
+            </p>
+        </details>
+    </section>
+
+    <br />
+
+    <form action="#" method="post" aria-label="Job application form">
+
+        <!-- Personal Information -->
+        <section>
+            <fieldset>
+                <legend><strong>Personal Information</strong></legend>
+
+                <label for="full_name">Full Name</label><br />
+                <input type="text" id="full_name" name="full_name" required minlength="3">
+                <br /><br />
+
+                <label for="email">Email Address</label><br />
+                <input type="email" id="email" name="email" required>
+                <br /><br />
+
+                <label for="pass">Create Password</label><br />
+                <input
+                    type="password"
+                    id="pass"
+                    name="pass"
+                    required
+                    minlength="8"
+                    pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,}"
+                    aria-describedby="password-help">
+                    <br/>
+                    <br/>
+                <output id="password-help">
+                    Password must be at least 8 characters long and include uppercase,
+                    lowercase, and a number.
+                </output>
+                <br />
+                <br/>
+
+                <label for="dob">Date of Birth</label><br />
+                <input type="date" id="dob" name="dob" required>
+                <br /><br />
+
+                <p id="gender-group">Gender</p>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label><br />
+
+                <input type="radio" id="female" name="gender"  value="female">
+                <label for="female">Female</label><br />
+
+                <input type="radio" id="other" name="gender"  value="other">
+                <label for="other">Other</label>
+            </fieldset>
+        </section>
+
+        <br />
+
+        <!-- Contact Details -->
+        <section>
+            <fieldset>
+                <legend><strong>Contact Details</strong></legend>
+
+                <label for="phone">Phone Number</label><br />
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    required
+                    pattern="[0-9]{10}"
+                    aria-describedby="phone-help">
+                <p id="phone-help">Enter a 10-digit mobile number without spaces.</p>
+                <br />
+
+                <label for="country">Country</label><br />
+                <select id="country" name="country" required>
+                    <option value="">Select Country</option>
+                    <option value="India">India</option>
+                    <option value="Pakistan">Pakistan</option>
+                    <option value="Bangladesh">Bangladsh</option>
+                </select>
+                <br /><br />
+
+                <label for="state">State</label><br />
+                <select id="state" name="state">
+                    <optgroup label="Indian States">
+                        <option value="HP">Himachal Pradesh</option>
+                        <option value="MH">Maharashtra</option>
+                        <option value="KA">Karnataka</option>
+                    </optgroup>
+                    <optgroup label="Other">
+                        <option value="NA">Not Applicable</option>
+                    </optgroup>
+                </select>
+            </fieldset>
+        </section>
+
+        <br />
+
+        <!-- Job Preferences -->
+        <section>
+            <fieldset>
+                <legend><strong>Job Preferences</strong></legend>
+
+                <label for="domain">Preferred Job Domain</label><br />
+                <select id="domain" name="domain" required>
+                    <option value="">Select Domain</option>
+
+                    <optgroup label="Web Development">
+                        <option value="frontend">Frontend Development</option>
+                        <option value="backend">Backend Development</option>
+                    </optgroup>
+
+                    <optgroup label="Data Science">
+                        <option value="ml">Machine Learning</option>
+                        <option value="data-analysis">Data Analysis</option>
+                    </optgroup>
+
+                    <optgroup label="Cybersecurity">
+                        <option value="soc">SOC Analyst</option>
+                        <option value="pentesting">Penetration Testing</option>
+                    </optgroup>
+                </select>
+                <br /><br />
+
+                <input type="checkbox" id="alerts" name="alerts" aria-describedby="alerts-help">
+                <label for="alerts">Receive job-related updates by subscribing to the newsteller</label>
+                <p id="alerts-help">
+                    You will receive notifications about relevant job openings.
+                </p>
+                <br />
+
+                <label for="exp">Brief Work Experience</label><br />
+                <textarea id="exp" name="exp" rows="4" cols="30" minlength="12"></textarea>
+            </fieldset>
+        </section>
+
+        <br />
+
+        <!-- Terms and Agreement -->
+        <section>
+            <fieldset>
+                <legend><strong>Terms & Agreement</strong></legend>
+
+                <input type="checkbox" id="terms" name="terms" required aria-describedby="terms-help">
+                <label for="terms">I confirm that all information provided is accurate</label>
+                <p id="terms-help">
+                    You must agree before submitting the application.
+                </p>
+            </fieldset>
+        </section>
+
+        <br />
+        <br />
+
+        <!-- Form Controls -->
+        <button type="submit">Apply</button>
+        <button type="reset">Reset</button>
+        <!-- The reset button will reset the form completely and data will not be saved -->
+         <!-- by clicking on apply button atleast we can see the filled details within the url if we use the get method -->
+
+    </form>
+</main>
+
+<footer>
+    <p>&copy; 2026 Job Application Portal by Vanshaj</p>
+</footer>
+
+</body>
+</html>

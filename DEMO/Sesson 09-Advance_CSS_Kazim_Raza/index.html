@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevCraft - UI/UX Design & Development Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER BLOCK -->
+    <header class="header">
+        <nav class="header__navbar">
+            <div class="navbar__logo">DevCraft</div>
+            <ul class="navbar__links">
+                <li class="nav-menu__item">
+                    <a href="#services" class="nav-menu__link">Services</a>
+                </li>
+                <li class="nav-menu__item">
+                    <a href="#pricing" class="nav-menu__link">Pricing</a>
+                </li>
+                <li class="nav-menu__item">
+                    <a href="#team" class="nav-menu__link">Team</a>
+                </li>
+                <li class="nav-menu__item">
+                    <a href="#contact" class="nav-menu__link">Contact</a>
+                </li>
+                <li class="nav-menu__item">
+                    <a href="#" class="nav-menu__link nav-menu__link--button">Get Started</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- HERO BLOCK -->
+        <section class="hero">
+            <div class="hero__content content">
+                <h1 class="content__title">Design & Development Solutions for Modern Businesses</h1>
+                <p class="content__description">Transform your ideas into stunning digital experiences with our expert team of designers and developers</p>
+                <button class="content__button button button--primary">Start Your Project Today</button>
+            </div>
+            <div class="hero__image">
+                <div class="hero__placeholder placeholder"></div>
+            </div>
+        </section>
+
+        <!-- TRUSTED-BY BLOCK -->
+        <section class="trusted-by">
+    <p class="trusted-by__subtitle subtitle">Trusted By Leading Companies</p>
+
+    <div class="trusted-by__logos client-logos">
+        <div class="client-logos__item">Client 1</div>
+        <div class="client-logos__item">Client 2</div>
+        <div class="client-logos__item">Client 3</div>
+        <div class="client-logos__item">Client 4</div>
+        <div class="client-logos__item">Client 5</div>
+        <div class="client-logos__item">Client 6</div>
+    </div>
+</section>
+
+
+        <!-- SERVICES BLOCK -->
+        <section id="services" class="services">
+            <p class="services__subtitle subtitle">What We Do</p>
+            <h2 class="services__title section-title">Our Core Services</h2>
+            
+            <div class="services__grid grid">
+                <!-- Service Card 1 -->
+                <div class="grid__item service-card">
+                    <div class="service-card__icon">🎨</div>
+                    <h3 class="service-card__title">UI/UX Design</h3>
+                    <p class="service-card__description">Create beautiful and intuitive interfaces that engage users and drive conversions with modern design principles.</p>
+                    <a href="#" class="service-card__link link">Learn more →</a>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="grid__item service-card">
+                    <div class="service-card__icon">💻</div>
+                    <h3 class="service-card__title">Web Development</h3>
+                    <p class="service-card__description">Build fast, scalable, and responsive web applications using cutting-edge technologies and best practices.</p>
+                    <a href="#" class="service-card__link link">Learn more →</a>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="grid__item service-card">
+                    <div class="service-card__icon">📱</div>
+                    <h3 class="service-card__title">Mobile Apps</h3>
+                    <p class="service-card__description">Develop native and cross-platform mobile applications that deliver exceptional user experiences.</p>
+                    <a href="#" class="service-card__link link">Learn more →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING BLOCK -->
+        <section id="pricing" class="pricing">
+            <div class="pricing__header">
+                <h2 class="pricing__title">
+                    We build <span class="section-title__highlight">reliable infrastructure</span> with comprehensive tools
+                </h2>
+            </div>
+            
+            <div class="pricing__cards pricing-cards">
+                <!-- Pricing Card 1 - Starter -->
+                <div class="pricing-cards__item pricing-card">
+                    <div class="pricing-card__tier">STARTER</div>
+                    <div class="pricing-card__amount">
+                        <span class="pricing-card__price">$2500</span>
+                        <span class="pricing-card__period">/month</span>
+                    </div>
+                    <ul class="pricing-card__features features-list">
+                        <li class="features-list__item">10 billable hours per month</li>
+                        <li class="features-list__item">Hourly rate of $250</li>
+                        <li class="features-list__item">Unused hours roll over</li>
+                        <li class="features-list__item">Email & chat support</li>
+                        <li class="features-list__item">Basic project management</li>
+                    </ul>
+                    <button class="pricing-card__button button button--secondary">Contact Us</button>
+                </div>
+                
+                <!-- Pricing Card 2 - Professional (Popular) -->
+                <div class="pricing-cards__item pricing-card pricing-card--popular">
+                    <div class="pricing-card__badge badge badge--bestseller" data-tooltip="Most Popular Choice">
+                        BESTSELLER
+                    </div>
+                    <div class="pricing-card__tier">PROFESSIONAL</div>
+                    <div class="pricing-card__amount">
+                        <span class="pricing-card__price">$5000</span>
+                        <span class="pricing-card__period">/month</span>
+                    </div>
+                    <ul class="pricing-card__features features-list">
+                        <li class="features-list__item">20 billable hours per month</li>
+                        <li class="features-list__item">Hourly rate of $250</li>
+                        <li class="features-list__item">Unused hours roll over</li>
+                        <li class="features-list__item">Priority support 24/7</li>
+                        <li class="features-list__item">Advanced project tracking</li>
+                    </ul>
+                    <button class="pricing-card__button button button--featured">Contact Us</button>
+                </div>
+                
+                <!-- Pricing Card 3 - Enterprise -->
+                <div class="pricing-cards__item pricing-card">
+                    <div class="pricing-card__tier">ENTERPRISE</div>
+                    <div class="pricing-card__amount">
+                        <span class="pricing-card__price">$15000</span>
+                        <span class="pricing-card__period">/month</span>
+                    </div>
+                    <ul class="pricing-card__features features-list">
+                        <li class="features-list__item">60 billable hours per month</li>
+                        <li class="features-list__item">Hourly rate of $250</li>
+                        <li class="features-list__item">Unused hours roll over</li>
+                        <li class="features-list__item">Dedicated account manager</li>
+                        <li class="features-list__item">Custom solutions & SLA</li>
+                    </ul>
+                    <button class="pricing-card__button button button--secondary">Contact Us</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEAM BLOCK -->
+        <section id="team" class="team">
+            <p class="team__subtitle subtitle">Meet Our Team</p>
+            <h2 class="team__title section-title">Talented Professionals</h2>
+            
+            <div class="team__grid team-grid">
+                <!-- Team Member 1 -->
+                <div class="team-grid__item team-card">
+                    <div class="team-card__image">
+                        <div class="team-card__avatar avatar">JD</div>
+                    </div>
+                    <h3 class="team-card__name">John Doe</h3>
+                    <p class="team-card__role">Lead Developer</p>
+                </div>
+                
+                <!-- Team Member 2 -->
+                <div class="team-grid__item team-card">
+                    <div class="team-card__image">
+                        <div class="team-card__avatar avatar">SJ</div>
+                    </div>
+                    <h3 class="team-card__name">Sarah Johnson</h3>
+                    <p class="team-card__role">UI/UX Designer</p>
+                </div>
+                
+                <!-- Team Member 3 -->
+                <div class="team-grid__item team-card">
+                    <div class="team-card__image">
+                        <div class="team-card__avatar avatar">MK</div>
+                    </div>
+                    <h3 class="team-card__name">Mike Kim</h3>
+                    <p class="team-card__role">Project Manager</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA BLOCK -->
+        <section class="cta">
+            <div class="cta__content">
+                <div class="cta__icon">🚀</div>
+                <h2 class="cta__title">We're Building Open Source Software</h2>
+                <p class="cta__description">Join our community and contribute to amazing projects</p>
+                <button class="cta__button button button--primary">Follow us on GitHub</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER BLOCK -->
+    <footer id="contact" class="footer">
+        <div class="footer__content footer-content">
+            <!-- Footer Column 1 -->
+            <div class="footer-content__column footer-column">
+                <h4 class="footer-column__title">Services</h4>
+                <ul class="footer-column__list">
+                    <li class="footer-column__item">
+                        <a href="#" class="footer-column__link">UI/UX Design</a>
+                    </li>
+                    <li class="footer-column__item">
+                        <a href="#" class="footer-column__link">Web Development</a>
+                    </li>
+                    <li class="footer-column__item">
+                        <a href="#" class="footer-column__link">Mobile Apps</a>
+                    </li>
+                    <li class="footer-column__item">
+                        <a href="#" class="footer-column__link">Consulting</a>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Footer Column 2 -->
+            <div class="footer-content__column footer-column">
+                <h4 class="footer-column__title">Company</h4>
+                <ul class="footer-column__list">
+                    <li class="footer-column__item">
+                        <a href="#" class="footer-column__link">About Us</a>
+                    </li>
+                    <li class="footer-column__item">
+                        <a href="#" class="footer-column__link">Careers</a>
+                    </li>
+                    <li class="footer-column__item">
+                        <a href="#" class="footer-column__link">Blog</a>
+                    </li>
+                    <li class="footer-column__item">
+                        <a href="#" class="footer-column__link">Press Kit</a>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Footer Column 3 -->
+            <div class="footer-content__column footer-column">
+                <h4 class="footer-column__title">Contact</h4>
+                <ul class="footer-column__list">
+                    <li class="footer-column__item">
+                        <a href="mailto:hello@devcraft.com" class="footer-column__link">hello@devcraft.com</a>
+                    </li>
+                    <li class="footer-column__item">
+                        <a href="#" class="footer-column__link">Twitter</a>
+                    </li>
+                    <li class="footer-column__item">
+                        <a href="#" class="footer-column__link">LinkedIn</a>
+                    </li>
+                    <li class="footer-column__item">
+                        <a href="#" class="footer-column__link">GitHub</a>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Footer Column 4 -->
+            <div class="footer-content__column footer-column">
+                <h4 class="footer-column__title">Legal</h4>
+                <ul class="footer-column__list">
+                    <li class="footer-column__item">
+                        <a href="#" class="footer-column__link">Privacy Policy</a>
+                    </li>
+                    <li class="footer-column__item">
+                        <a href="#" class="footer-column__link">Terms of Service</a>
+                    </li>
+                    <li class="footer-column__item">
+                        <a href="#" class="footer-column__link">Cookie Policy</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer__bottom">
+            <p class="footer__copyright">&copy; 2024 DevCraft. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

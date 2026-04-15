@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Listing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="page__title">Product Listing</h1>
+
+  <div class="filters">
+      <select class="filters__select">
+      <option>All Categories</option>
+      <option>Stationery</option>
+      <option>Electronics</option>
+      <option>Accessories</option>
+    </select>
+
+    <select class="filters__select">
+        <optgroup label="Sort By Prices">
+          <option>Low → High</option>
+          <option>High → Low</option>
+        </optgroup>
+      </select>
+    <select class="filters__select">
+      <option>Auto Grid</option>  
+      <option>2 Columns</option>
+      <option>3 Columns</option>
+      <option>4 Columns</option>
+        
+    </select>
+  </div>
+
+  <div class="product-list">
+
+    <div class="product-card">
+      <h3 class="product-card__title">Notebook</h3>
+      <p class="product-card__price">₹99</p>
+      <p class="product-card__category">Stationery</p>
+    </div>
+
+    <div class="product-card">
+      <h3 class="product-card__title">Water Bottle</h3>
+      <p class="product-card__price">₹299</p>
+      <p class="product-card__category">Accessories</p>
+      <span class="product-card__badge">Out of Stock</span>
+    </div>
+
+    <div class="product-card">
+      <h3 class="product-card__title">Wireless Mouse</h3>
+      <p class="product-card__price">₹799</p>
+      <p class="product-card__category">Electronics</p>
+    </div>
+
+    <div class="product-card">
+      <h3 class="product-card__title">Headphones</h3>
+      <p class="product-card__price">₹1999</p>
+      <p class="product-card__category">Electronics</p>
+    </div>
+
+  </div>
+   <script src="script.js"></script>
+
+</body>
+</html>

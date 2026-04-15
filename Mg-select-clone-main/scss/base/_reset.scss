@@ -1,0 +1,40 @@
+@import 'typography';
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+.page-body {
+  background: $color-black;
+  color: $color-white;
+  font-family: $font-family-primary;
+  overflow-x: hidden;
+  line-height: 1.5;
+}
+.btn-reset {
+  @include button-reset;
+}
+.link-base {
+  color: inherit;
+  text-decoration: none;
+}
+.media-base {
+  display: block;
+  max-width: 100%;
+}
+.input-base {
+  font: inherit;
+  color: inherit;
+}
+.list-base {
+  list-style: none;
+}
+.fieldset-base {
+  border: none;
+}
+html {
+  scroll-behavior: smooth;
+}

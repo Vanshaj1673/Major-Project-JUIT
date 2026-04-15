@@ -1,0 +1,45 @@
+@font-face {
+  font-family: 'Sequel';
+  src: url('../../assets/fonts/sequel.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+.page-body {
+  font-family: $font-family-primary;
+  font-size: $font-size-base;
+  font-weight: $font-weight-normal;
+  line-height: 1.6;
+}
+.heading-1,
+.heading-2,
+.heading-3,
+.heading-4,
+.heading-5,
+.heading-6 {
+  font-weight: $font-weight-normal;
+  line-height: 1.2;
+}
+.heading-1 {
+  font-size: $font-size-3xl;
+}
+.heading-2 {
+  font-size: $font-size-5xl;
+}
+.heading-3 {
+  font-size: $font-size-2xl;
+}
+.heading-4 {
+  font-size: $font-size-2xl;
+}
+.text-body {
+  margin-bottom: 0;
+}
+
+.text-uppercase {
+  @include text-uppercase-spaced;
+}
+
+.text-truncate {
+  @include text-truncate;
+}
